@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="EmployeeService.Test/EmployeeService.Test.csproj" Id="ca4479f9-61c2-4814-86ea-935c0c1de306" />
+  <Project Path="EmployeeService/EmployeeService.csproj" />
+  <Project Path="OrganisationService.Test/OrganisationService.Test.csproj" Id="7901d3e7-ef47-4b36-b87c-5b7b10045967" />
+  <Project Path="OrganisationService/OrganisationService.csproj" />
+  <Project Path="Shared/Shared.csproj" Id="43df1278-a1ff-4af7-bbca-df1d339a91f9" />
+</Solution>
